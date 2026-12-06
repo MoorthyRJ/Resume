@@ -1,0 +1,50 @@
+PROJECT PHOTO GALLERIES
+
+The Projects section has a thumbnail for each domain. Open a domain's
+gallery to browse its individual projects and captioned media.
+
+CURRENT MEDIA
+
+Networking:
+  DNS: thumbnail and screenshots in media\projects\networking\DNS\
+  Enterprise Network: 7 screenshots in
+    media\projects\networking\Enterprise_Network\Photos\
+  Multi-Area OSPF: 7 screenshots in
+    media\projects\networking\Multi_Area_OSPF\images\
+  Subnetting: demo video in media\projects\networking\Subnetting\
+
+Firewall:
+  FortiGate LABs — Dual ISP Failover: topology image and demo video in
+    media\projects\firewall\DUAL-ISP FAILOVER\
+
+Python automation:
+  No photos or videos are in the folder yet.
+
+ADD MORE PHOTOS OR VIDEOS
+
+1. Copy your files into the matching project folder above.
+2. Open index.html in VS Code and find that project's
+   project-photo-grid.
+3. Add a figure for each new file. For example:
+
+<figure class="project-media-item">
+  <img src="media/projects/networking/DNS/my-screenshot.png"
+       alt="Short description of what this screenshot shows" loading="lazy">
+  <figcaption>Write a short caption for this photo</figcaption>
+</figure>
+
+Video example:
+
+<figure class="project-media-item">
+  <video controls preload="metadata" playsinline>
+    <source src="media/projects/python-automation/demo.mp4" type="video/mp4">
+    Your browser does not support embedded videos.
+  </video>
+  <figcaption>Write a short caption for this video</figcaption>
+</figure>
+
+The site is static and has no upload form. To publish changes, upload the
+entire Resume_Website folder, including its media subfolders, to your host.
+Before publishing network screenshots, check that they do not reveal
+credentials, private addressing, real customer names, or other details
+you do not want public.
